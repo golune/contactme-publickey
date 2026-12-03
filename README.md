@@ -80,7 +80,7 @@ En4K/nRJg8i4jCgjzSVRamIT6cn66OUxqvlv2pPtMJwgnnGk9eQN
 
 You are encouraged, though not required, to encrypt your correspondence using the public key provided above.
 
-If you intend to receive an encrypted response, please include your public key, preferably as an attachment. If you are sending a one-off message that does not warrant a response, this is unnecessary.
+If you intend to receive an encrypted response, please include your public key, preferably **not** as an attachment. My email service **blocks** all attachments by default. If you are sending a one-off message that does not warrant a response, this is unnecessary.
 
 ## Security & authenticity
 
