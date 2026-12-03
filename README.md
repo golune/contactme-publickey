@@ -64,7 +64,6 @@ En4K/nRJg8i4jCgjzSVRamIT6cn66OUxqvlv2pPtMJwgnnGk9eQN
 =cGsR
 -----END PGP PUBLIC KEY BLOCK-----
 ```
-
 ## Why might you contact me?
 
 - Security vulnerabilities or suspicious behaviour in any of my projects.
@@ -80,28 +79,34 @@ En4K/nRJg8i4jCgjzSVRamIT6cn66OUxqvlv2pPtMJwgnnGk9eQN
 
 You are encouraged, though not required, to encrypt your correspondence using the public key provided above.
 
-If you intend to receive an encrypted response, please include your public key, preferably **not** as an attachment. My email service **blocks** all attachments by default. If you are sending a one-off message that does not warrant a response, this is unnecessary.
+When sending encrypted correspondence, please use **inline PGP rather than PGP/MIME**. My email service **blocks all attachments by default**.
+
+If you intend to receive an encrypted response, please include your ASCII-armored public key directly in the body of your message, preferably at the end. If you are sending a one-off message that does not warrant an encrypted response, including your public key is unnecessary.
 
 ## Security & authenticity
 
 Do not implicitly trust correspondence merely because it originates from my email address. If authenticity is of particular importance, request a cryptographically signed response and verify it against a previously trusted copy of my public key.
 
-My writing style varies considerably. Differences in vocabulary, formality, punctuation, or general demeanour are not necessarily indicative of compromise.
+My writing style varies considerably. Differences in vocabulary, formality, punctuation, or general demeanour are not necessarily indicative of compromise. Cryptographic verification is preferable to stylistic speculation.
 
-If my keypair is ever compromised or otherwise becomes inaccessible, this repository may be updated with a replacement public key. Where possible, key transitions will be cryptographically authenticated using the preceding key.
+If my keypair is ever compromised or otherwise becomes inaccessible, this repository may be updated with a replacement public key. Where possible, key transitions will be cryptographically authenticated using the preceding key, provided it remains accessible and uncompromised.
 
-A replacement key that cannot be authenticated by the preceding key should not be implicitly trusted.
+A replacement key that cannot be authenticated by a previously trusted, uncompromised key should not be implicitly trusted. In such circumstances, authenticity should be established through an independent channel.
 
 ## Responsible disclosure
 
 If you discover a security vulnerability in one of my projects, particularly one that could compromise the privacy or security of its users, I would appreciate private disclosure before public dissemination.
 
-Please provide sufficient technical information to reproduce and investigate the issue. Encrypt sensitive details where appropriate.
+Please provide sufficient technical information to reproduce and investigate the issue. Encrypt sensitive details where appropriate, and include any relevant logs, code snippets, or reproduction instructions directly in the body of your message rather than as attachments.
 
 ## A note on trust
 
 The availability of my source code does not inherently make my software trustworthy, nor does the availability of my public key inherently make my identity verifiable.
 
+Encryption does not inherently establish authenticity, and cryptographic signatures are only as meaningful as the trust established in the corresponding signing key.
+
 Audit what you execute. Verify what you receive. Establish trust independently wherever possible.
+
+I am not exempt from the scrutiny I encourage you to apply to others.
 
 I am not exempt from the scrutiny I encourage you to apply to others.
