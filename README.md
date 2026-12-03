@@ -108,5 +108,3 @@ Encryption does not inherently establish authenticity, and cryptographic signatu
 Audit what you execute. Verify what you receive. Establish trust independently wherever possible.
 
 I am not exempt from the scrutiny I encourage you to apply to others.
-
-I am not exempt from the scrutiny I encourage you to apply to others.
